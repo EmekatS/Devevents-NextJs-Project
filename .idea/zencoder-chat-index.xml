@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ai.zencoder.plugin.chat.index">
+    <option name="activeChatId" value="616127eb-5696-4c5d-ba40-241bc37bc115" />
+    <option name="chatMetadata" value="{&quot;616127eb-5696-4c5d-ba40-241bc37bc115&quot;:{&quot;id&quot;:&quot;616127eb-5696-4c5d-ba40-241bc37bc115&quot;,&quot;title&quot;:&quot;Whispering Field Notes&quot;,&quot;createdAt&quot;:1766124020184,&quot;updatedAt&quot;:1766124030713,&quot;isAgent&quot;:true,&quot;isNameGenerated&quot;:true,&quot;messageCount&quot;:2,&quot;lastMessagePreview&quot;:&quot;The user has opened a file showing me the contents of `app/page.tsx`. This is a Next.js page compone...&quot;}}" />
+  </component>
+</project>
