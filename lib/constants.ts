@@ -10,74 +10,74 @@ export type EventItem = {
 export const events: EventItem[] = [
     {
         image: "/images/event1.png",
-        title: "Event 1",
-        slug: "event-1",
-        location: "Location - 1",
-        date: "Date - 1",
-        time: "Time - 1"
+        title: "JSConf EU",
+        slug: "jsconf-eu",
+        location: "Berlin, Germany",
+        date: "June 15–16, 2025",
+        time: "09:00 AM – 05:00 PM"
     },
     {
         image: "/images/event2.png",
-        title: "Event 2",
-        slug: "event-2",
-        location: "Location - 2",
-        date: "Date - 2",
-        time: "Time - 2"
+        title: "Google I/O",
+        slug: "google-io",
+        location: "Mountain View, California, USA",
+        date: "May 14–15, 2025",
+        time: "10:00 AM – 06:00 PM"
     },
     {
         image: "/images/event3.png",
-        title: "Event 3",
-        slug: "event-3",
-        location: "Location - 3",
-        date: "Date - 3",
-        time: "Time - 3"
+        title: "React Summit",
+        slug: "react-summit",
+        location: "Amsterdam, Netherlands",
+        date: "April 17–19, 2025",
+        time: "09:30 AM – 05:30 PM"
     },
     {
         image: "/images/event4.png",
-        title: "Event 4",
-        slug: "event-4",
-        location: "Location - 4",
-        date: "Date - 4",
-        time: "Time - 4"
+        title: "Apple WWDC",
+        slug: "apple-wwdc",
+        location: "Cupertino, California, USA",
+        date: "June 3–7, 2025",
+        time: "10:00 AM – 04:00 PM"
+    },
+    {
+        image: "/images/event5.png",
+        title: "ETHGlobal Hackathon",
+        slug: "ethglobal-hackathon",
+        location: "Paris, France",
+        date: "July 12–14, 2025",
+        time: "All Day"
+    },
+    {
+        image: "/images/event6.png",
+        title: "PyCon",
+        slug: "pycon",
+        location: "Pittsburgh, Pennsylvania, USA",
+        date: "April 23–27, 2025",
+        time: "09:00 AM – 05:00 PM"
+    },
+    {
+        image: "/images/event2.png",
+        title: "AfricaHacks Global Hackathon",
+        slug: "africahacks-global",
+        location: "Lagos, Nigeria",
+        date: "August 9–11, 2025",
+        time: "08:00 AM – 08:00 PM"
     },
     {
         image: "/images/event4.png",
-        title: "Event 4",
-        slug: "event-4",
-        location: "Location - 4",
-        date: "Date - 4",
-        time: "Time - 4"
+        title: "Web Summit",
+        slug: "web-summit",
+        location: "Lisbon, Portugal",
+        date: "November 11–14, 2025",
+        time: "09:00 AM – 06:00 PM"
     },
     {
         image: "/images/event1.png",
-        title: "Event 1",
-        slug: "event-1",
-        location: "Location - 1",
-        date: "Date - 1",
-        time: "Time - 1"
-    },
-    {
-        image: "/images/event1.png",
-        title: "Event 1",
-        slug: "event-1",
-        location: "Location - 1",
-        date: "Date - 1",
-        time: "Time - 1"
-    },
-    {
-        image: "/images/event1.png",
-        title: "Event 1",
-        slug: "event-1",
-        location: "Location - 1",
-        date: "Date - 1",
-        time: "Time - 1"
-    },
-    {
-        image: "/images/event1.png",
-        title: "Event 1",
-        slug: "event-1",
-        location: "Location - 1",
-        date: "Date - 1",
-        time: "Time - 1"
-    },
-]
+        title: "MIT Reality Hack",
+        slug: "mit-reality-hack",
+        location: "Cambridge, Massachusetts, USA",
+        date: "January 23–27, 2025",
+        time: "All Day"
+    }
+];
